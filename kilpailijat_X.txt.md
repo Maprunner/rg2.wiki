@@ -13,7 +13,7 @@ Prefix GPS added if a GPS route.
 Seconds from midnight.
 
 ## 5) Database id
-Typically <BOF number>_<Name>
+Typically (BOF number_(Name)
 
 ## 6)Score result ID
 Reference into ratapisteet_X.txt if this is a score event. Else blank.
