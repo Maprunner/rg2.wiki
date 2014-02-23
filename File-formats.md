@@ -1,6 +1,6 @@
 Data files are stored in the kartat directory. File names include _X to indicate association with a specific event ID.
 The data files are:
-* hajontakanta_X.txt
+* hajontakanta_X.txt: Sequence of controls for score events.
 * kartat.txt: Map details
 * keksi.txt: Cookies (not used in RG2)
 * kilpailijat_X.txt: Results and splits
@@ -8,10 +8,10 @@ The data files are:
 * kommentit_X.txt: Comments
 * merkinnat_X.txt: Drawn routes
 * radat_X.txt: Template for drawing courses
-* rastikanta_X.txt
-* ratakanta_X.txt
-* ratapisteet_X.txt
-* sarjakanta_X.txt Course details for deleted courses
-* sarjat_X.txt: Course details
-* sarjojenkoodit_X.txt: Control on each course
+* rastikanta_X.txt: Temporary file that is deleted once event is set up correctly. Can be ignored.
+* ratakanta_X.txt: Temporary file that is deleted once event is set up correctly. Can be ignored.
+* ratapisteet_X.txt: Contol locations for each course.
+* sarjakanta_X.txt: Temporary file that is deleted once event is set up correctly. Can be ignored.
+* sarjat_X.txt: Course names.
+* sarjojenkoodit_X.txt: Controls on each course
 * uspsw.txt: Password
