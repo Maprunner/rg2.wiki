@@ -2,7 +2,7 @@ Data files are stored in the kartat directory. File names include _X to indicate
 The data files are:
 * hajontakanta_X.txt: Sequence of controls for score events.
 * kartat.txt: Map details
-* keksi.txt: Cookies (not used in RG2)
+* keksi.txt: Cookies
 * kilpailijat_X.txt: Results and splits
 * [kisat.txt](https://github.com/Maprunner/rg2/wiki/kisat.txt): Event details.
 * kommentit_X.txt: Comments
