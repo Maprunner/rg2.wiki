@@ -17,6 +17,8 @@ Supported formats:
 * Results file: Sportident CSV file
 * Course file: IOF XML 2.0
 
+As of version RG2 0.5.11 the save event functionality creates courses but does not upload results.
+
 # Edit event
 Select the required event in the dropdown.
 
