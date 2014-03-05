@@ -1,0 +1,33 @@
+# Important
+Manager functionality is still under development and is not yet ready to replace RG1. Make sure you back up your kartat directory before trying the RG2 manager functionality. I suggest you only use it to set up test events at present.
+
+# Security
+RG2 uses similar principles to RG1. It stores an encrypted password file (rg2userinfo.txt) in the kartat directory. If the file does not exist then it is created the first time that anyone tries to log in. The file can be deleted at any time if you have the necessary privileges. This would normally be via an FTP account. There is no ability to reset or retrieve passwords, and only one user can be created.
+
+# Accessing manager functionality
+The login page can be accessed by adding "?manage" to the normal web address (e.g. http://www.club.routegadget.co/uk/rg2?manage).
+
+Once you have logged in you will have access to three tabs:
+1. Add event
+2. Edit event
+3. Add map
+
+# Create event
+Supported formats:
+* Results file: Sportident CSV file
+* Course file: IOF XML 2.0
+
+# Edit event
+Select the required event in the dropdown.
+
+The available options are then:
+* Edit event details
+* Delete route
+* Delete event.
+
+# Add map
+This currently only supports JPG files.
+
+If the map is georeferenced then it is possible to read in the associated world file. This will allow alignment of courses and GPS files. The world file can be created as part of the OCAD export to JPG. A JGW file will be created in the same directory as the JPG file. Other methods are possible.
+
+You need to specify the co-ordinate system used when producing the map. At present the only supported format is the UK National Grid.
