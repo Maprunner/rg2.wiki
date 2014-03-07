@@ -1,1 +1,1 @@
-Welcome to the rg2 wiki!
+Welcome to the RG2 wiki. Information is slowly being added here. For now the best place to start is on the [contents page] (https://github.com/Maprunner/rg2/wiki/_pages).
