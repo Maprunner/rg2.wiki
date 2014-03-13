@@ -2,7 +2,7 @@
 Manager functionality is still under development and is not yet ready to replace RG1. Make sure you back up your kartat directory before trying the RG2 manager functionality. I suggest you only use it to set up test events at present. Make sure you have at least version 0.6.0 of RG2. You can check this on the "about" dialog that comes up when you click the question mark in the top right of the screen.
 
 # Security
-RG2 uses similar principles to RG1. It stores an encrypted password file (rg2userinfo.txt) in the kartat directory. User names and passwords must be at least five characters. If the file does not exist then it is created the first time that anyone tries to log in. The file can be deleted at any time if you have the necessary privileges. This would normally be via an FTP account. There is no ability to reset or retrieve passwords, and only one user can be created.
+RG2 uses similar principles to RG1. It stores an encrypted password file (rg2userinfo.txt) in the kartat directory. User names and passwords must be at least five characters. If the file does not exist then it is created the first time that anyone tries to log in. The file can be deleted at any time if you have the necessary privileges. This would normally be via an FTP account. There is no ability to reset or retrieve passwords (other than by deleting the user file), and only one user can be created.
 
 # Accessing manager functionality
 The login page can be accessed by adding "?manage" to the normal web address (e.g. http://www.club.routegadget.co/uk/rg2?manage).
