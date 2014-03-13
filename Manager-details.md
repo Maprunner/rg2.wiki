@@ -12,10 +12,12 @@ Once you have logged in you will have access to three tabs:
 2. Edit event
 3. Add map
 
-# Create event
+# Add event
 Supported formats:
-* Results file: Sportident CSV file. It will automatically detect if you are using commas or semicolons as the separator.
-* Course file: IOF XML 2.0.3 (tested from OCAD and Condes)and 3.0 (tested from OCAD)
+* Results file: Sportident CSV file. It will automatically detect if you are using commas or semicolons as the separator. If you are using Autodownload then you need to generate the file using the "Export OE splits" option.
+* Course file: IOF XML 2.0.3 (tested from OCAD and Condes)and IOF XML 3.0 (tested from OCAD).
+
+If you hae a georeferenced map and course file (IOF XML 3.0) then the controls will be automatically aligned when you import them.
 
 # Edit event
 Select the required event in the dropdown.
