@@ -1,4 +1,10 @@
-Welcome to the RG2 wiki. Information is slowly being added here. For now the best place to start is on the [contents page] (https://github.com/Maprunner/rg2/wiki/_pages).
+Welcome to the RG2 wiki. 
+
+* User guide (coming soon I hope)
+* [Manager guide] (https://github.com/Maprunner/rg2/wiki/Manager-details)
+* [Developer guide] (https://github.com/Maprunner/rg2/wiki/Developer-information)
+
+See the [contents page] (https://github.com/Maprunner/rg2/wiki/_pages) for a full list of what is available.
 
 Some useful links:
 
