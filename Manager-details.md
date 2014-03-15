@@ -8,14 +8,16 @@ RG2 uses similar principles to RG1. It stores an encrypted password file (rg2use
 The login page can be accessed by adding "?manage" to the normal web address (e.g. http://www.club.routegadget.co/uk/rg2?manage).
 
 Once you have logged in you will have access to three tabs:
+
 1. Add event
 2. Edit event
 3. Add map
 
 # Add event
 Supported formats:
-* Results file: Sportident CSV file. It will automatically detect if you are using commas or semicolons as the separator. If you are using Autodownload then you need to generate the file using the "Export OE splits" option.
-* Course file: IOF XML 2.0.3 (tested from OCAD and Condes)and IOF XML 3.0 (tested from OCAD).
+* Results file: Sportident CSV file, or any other CSV file that meets the [BOF results file requirements] (http://www.britishorienteering.org.uk/images/uploaded/downloads/events_results_submission_file_specification.pdf). RG2 will automatically detect if you are using commas or semicolons as the separator. If you are using [Autodownload] (http://www.sportident.co.uk/autodownload/) then you need to generate the file using the "Export OE splits" option.
+* Results file: IOF XML 2.0.3 and IOF XML 3.0. These may still not import corectly in all cases since there seems to be quite a lot of variation in how incomplete results are represented.
+* Course file: IOF XML 2.0.3 (tested from [OCAD] (https://www.ocad.com/en/), [Condes] (http://www.condes.net/)and [Purple Pen] (http://purplepen.golde.org/)) and IOF XML 3.0 (tested from OCAD).
 
 If you hae a georeferenced map and course file (IOF XML 3.0) then the controls will be automatically aligned when you import them.
 
