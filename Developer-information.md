@@ -1,5 +1,5 @@
 #Touch interface
-[hammer.js] (http://eightmedia.github.io/hammer.js/) is loaded to enable the touch interface. This is not ideal and isn't really the long-term solution, but for now it is has improved matters. touch-punch.js should be a better option but I have never managed to get it to work. jquery-ui will include touch handling in a later release so may be the long-term solution.
+After testing a number of possible touch interface solutions it turned out that a simple home-grown solution worked best. Therefore the touch interface does not include any libraries. This might change when jquery-ui adds support for touch, which is meant to happen somewhen.
 
 #Grunt file
 [grunt.js] (http://gruntjs.com/) is used to build releases and to install rg2 on the routegadget.co.uk sites. It would make sense to install [node.js] (http://nodejs.org/) first so that you can install things via npm.
