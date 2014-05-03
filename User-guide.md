@@ -1,5 +1,5 @@
 # Contents
-1. RG2 page layout
+1. [[RG2 page layout|User guide#RG2 page layout]]
 2. Events tab
 3. Courses tab
 4. Results tab
