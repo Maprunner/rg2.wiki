@@ -1,5 +1,5 @@
 # Contents
-1. [[RG2 page layout|User guide#RG2 page layout]]
+1. [[RG2 page layout|User guide#rg2-page-layout]]
 2. Events tab
 3. Courses tab
 4. Results tab
@@ -8,7 +8,7 @@
 7. Display options
 8. Useful things to know
 
-# RG2 page layout
+# <a name='rg2-page-layout'>RG2 page layout</a>
 ### Title bar
 This is across the top of the screen. If an event is loaded then details are shown here. The right hand side of the title bar shows icons to set display options.
 ### Information panel
