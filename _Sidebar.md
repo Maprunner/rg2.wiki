@@ -1,4 +1,4 @@
-# Contents
+### User guide contents
 1. RG2 page layout
 2. Events tab
 3. Courses tab
