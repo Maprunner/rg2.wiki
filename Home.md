@@ -1,6 +1,7 @@
 Welcome to the RG2 wiki. 
 
 * User guide (coming soon I hope)
+* [[Link Text|Manager-details]]
 * [Manager guide] (https://github.com/Maprunner/rg2/wiki/Manager-details)
 * [Developer guide] (https://github.com/Maprunner/rg2/wiki/Developer-information)
 
