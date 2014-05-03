@@ -32,13 +32,32 @@ You can display each course using the first checkbox and routes for the course u
 The totals row at the bottom of the table allows you to show or hide all courses and all routes.
 
 # <a name='results-tab'>Results tab</a>
+The results tab shows all results grouped by course. The checkbox next to a course name shows or hides the course on the map.
+
+Click on a course name to expand it and see the results for that course.
+
+Runners who have drawn their route have a "Track" checkbox. Use this to show or hide the route. All GPS routes are listed separately at the bottom of the results list.
+
+Select runners for replay using the checkbox at the end of the row.
+
+Runners who entered a comment when they drew their route are shown underlined. You can read the comment by hovering your mouse over the runner name.
 
 # <a name='draw-tab'>Draw tab</a>
 
+This tab allows you to draw your route or to upload a GPS file.
+
 # <a name='replay-control-panel'>Replay control panel</a>
+
+The replay control panel is only displayed if one or more runners have been selected for replay on the Results tab. It is shown in the bottom right corner of the screen
 
 # <a name='display-options'>Display options</a>
 
 # <a name='useful-things'>Useful things to know</a>
 
-1. Links to RG2 can take you directly to a specific event by including #xx at the end of the link, where xx is the event number displayed when you hover over the event on the Events tab. If no event is specified then you will be taken to the Events tab and no map will be loaded initially.
+1. You can hide the information panel by clicking on the small arrow at the top right of it, or by clicking on the RG2 icon in the Title bar.
+
+2. The replay control panel is only displayed if one or more runners have been selected for replay on the Results tab.
+
+3. You can configure many of the display options by clicking the Configuration icon (a cog) in the top right corner of the screen.
+
+4. Links to RG2 can take you directly to a specific event by including #xx at the end of the link, where xx is the event number displayed when you hover over the event on the Events tab. If no event is specified then you will be taken to the Events tab and no map will be loaded initially.
