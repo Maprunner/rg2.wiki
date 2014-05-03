@@ -2,9 +2,9 @@ Welcome to the RG2 wiki.
 
 * [[User guide|User-details]]
 * [[Manager guide|Manager-details]]
-* [[Developer guide|Dedveloper-information]]
+* [[Developer guide|Developer-information]]
 
-See the [[contents page|_pages]] for a full list of what is available.
+See the [[contents page|Home]] for a full list of what is available.
 
 Some useful external links:
 
