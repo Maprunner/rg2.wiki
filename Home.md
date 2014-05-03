@@ -1,6 +1,6 @@
 Welcome to the RG2 wiki. 
 
-* [[User guide|User-details]]
+* [[User guide|User-guide]]
 * [[Manager guide|Manager-details]]
 * [[Developer guide|Developer-information]]
 
