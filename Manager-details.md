@@ -1,5 +1,5 @@
 # Important
-Manager functionality is still under development, but has been used succsessfully for a number of events. Make sure you back up your kartat directory before trying the RG2 manager functionality. It's best to have at least version 0.6.14 of RG2. You can check this on the "about" dialog that comes up when you click the question mark in the top right of the screen.
+Manager functionality has been used successfully for a number of events, but you mat still find problems especially with results files and course files.
 
 # Security
 RG2 uses similar principles to RG1. It stores an encrypted password file (rg2userinfo.txt) in the kartat directory. User names and passwords must be at least five characters. If the file does not exist then it is created the first time that anyone tries to log in. The file can be deleted at any time if you have the necessary privileges. This would normally be via an FTP account. There is no ability to reset or retrieve passwords (other than by deleting the user file), and only one user can be created.
