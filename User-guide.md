@@ -46,6 +46,9 @@ Runners who entered a comment when they drew their route are shown underlined. Y
 
 This tab allows you to draw your route or to upload a GPS file.
 
+## GPS file adjustment
+When you upload a file it is initially fitted to the course as closely as possible. Adjustment handles (small dots) are added at the start and end of the route. These are green when free to move and red when locked. Left click on a handle to toggle the lock. You can stretch and rotate around a single locked point, or between two locked points. In future the plan is to georeference maps and courses when they are added to RG2, and no adjustment will then be needed.
+
 # <a name='replay-control-panel'>Replay control panel</a>
 
 The replay control panel is only displayed if one or more runners have been selected for replay on the Results tab. It is shown in the bottom right corner of the screen
