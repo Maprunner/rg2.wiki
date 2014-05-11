@@ -1,11 +1,17 @@
 # Important
-Manager functionality has been used successfully for a number of events, but you mat still find problems especially with results files and course files.
+Manager functionality has been used successfully for a number of events, but you may still find problems especially with results file and course file formats.
 
 # Security
 RG2 uses similar principles to RG1. It stores an encrypted password file (rg2userinfo.txt) in the kartat directory. User names and passwords must be at least five characters. If the file does not exist then it is created the first time that anyone tries to log in. The file can be deleted at any time if you have the necessary privileges. This would normally be via an FTP account. There is no ability to reset or retrieve passwords (other than by deleting the user file), and only one user can be created.
 
+This is NOT the same login and password as an RG1 account.
+
+If you are having problems then the first thing to do is log on to your site via FTP and delete the rg2userinfo.txt file. You will then be able to creat a new user name and password.
+
 # Accessing manager functionality
 The login page can be accessed by adding "?manage" to the normal web address (e.g. http://www.club.routegadget.co/uk/rg2?manage).
+
+There is a [introductory video] (http://screencast-o-matic.com/u/VJsd/RG2-Cassiobury-Manager-Demo) that shows an event being set up.
 
 Once you have logged in you will have access to three tabs:
 
@@ -17,7 +23,7 @@ Once you have logged in you will have access to three tabs:
 Supported formats:
 * Results file: Sportident CSV file, or any other CSV file that meets the [BOF results file requirements] (http://www.britishorienteering.org.uk/images/uploaded/downloads/events_results_submission_file_specification.pdf). RG2 will automatically detect if you are using commas or semicolons as the separator. If you are using [Autodownload] (http://www.sportident.co.uk/autodownload/) then you need to generate the file using the "Export OE splits" option.
 * Results file: IOF XML 2.0.3 and IOF XML 3.0. These may still not import corectly in all cases since there seems to be quite a lot of variation in how incomplete results are represented.
-* Course file: IOF XML 2.0.3 (tested from [OCAD] (https://www.ocad.com/en/), [Condes] (http://www.condes.net/)and [Purple Pen] (http://purplepen.golde.org/)) and IOF XML 3.0 (tested from OCAD).
+* Course file: IOF XML 2.0.3 (tested from [OCAD] (https://www.ocad.com/en/), [Condes] (http://www.condes.net/) and [Purple Pen] (http://purplepen.golde.org/)) and IOF XML 3.0 (tested from OCAD).
 
 If you hae a georeferenced map and course file (IOF XML 3.0) then the controls will be automatically aligned when you import them.
 
