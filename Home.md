@@ -2,7 +2,10 @@ Welcome to the RG2 wiki.
 
 * [[User guide|User-guide]]
 * [[Manager guide|Manager-details]]
+    * [[Splitsbrowser integration|Splitsbrowser integration]]
+    * [[Language configuration|Language configuration]]
 * [[Developer guide|Developer-information]]
+    * [[File formats|File formats]]
 
 See the [[contents page|Home]] for a full list of what is available.
 
