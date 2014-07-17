@@ -6,7 +6,7 @@ RG2 uses similar principles to RG1. It stores an encrypted password file (rg2use
 
 This is NOT the same login and password as an RG1 account.
 
-If you are having problems then the first thing to do is log on to your site via FTP and delete the rg2userinfo.txt file. You will then be able to creat a new user name and password.
+If you are having problems then the first thing to do is log on to your site via FTP and delete the rg2userinfo.txt file. You will then be able to create a new user name and password.
 
 # Accessing manager functionality
 The login page can be accessed by adding "?manage" to the normal web address (e.g. http://www.club.routegadget.co/uk/rg2?manage).
