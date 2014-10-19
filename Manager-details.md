@@ -7,12 +7,12 @@ If you are having problems then the first thing to do is log on to your site via
 
 # Caching
 
-You can improve the RG2 response time quite a lot (at least 0.5 seconds for big events!) by enabling caching of the JSON files. To do this create a directory called "cache" in the kartat directory. Every time RG2 gets a request it will look for a cached JSON file first, and will only recreate details from the .txt files if it cannot find one. The save functions delete the cached files every time something changes, so it should all work automatically. You can always delete any of the .json files or the whole cache directory at any time to force things to be done fromn first principles.
+You can improve the RG2 response time quite a lot (at least 0.5 seconds for big events!) by enabling caching of the JSON files. To do this create a directory called "cache" in the kartat directory. Every time RG2 gets a request it will look for a cached JSON file first, and will only recreate details from the .txt files if it cannot find one. The save functions delete the cached files every time something changes, so it should all work automatically. You can always delete any of the .json files or the whole cache directory at any time to force things to be done from first principles.
 
 # Accessing manager functionality
 The login page can be accessed by adding "?manage" to the normal web address (e.g. http://www.club.routegadget.co/uk/rg2?manage).
 
-There is a [introductory video] (http://screencast-o-matic.com/u/VJsd/RG2-Cassiobury-Manager-Demo) that shows an event being set up.
+There is an [introductory video] (http://screencast-o-matic.com/u/VJsd/RG2-Cassiobury-Manager-Demo) that shows an event being set up.
 
 Once you have logged in you will have access to three tabs:
 
@@ -26,7 +26,7 @@ Supported formats:
 * Results file: IOF XML 2.0.3 and IOF XML 3.0. These may still not import corectly in all cases since there seems to be quite a lot of variation in how incomplete results are represented.
 * Course file: IOF XML 2.0.3 (tested from [OCAD] (https://www.ocad.com/en/), [Condes] (http://www.condes.net/) and [Purple Pen] (http://purplepen.golde.org/)) and IOF XML 3.0 (tested from OCAD).
 
-If you hae a georeferenced map and course file (IOF XML 3.0) then the controls will be automatically aligned when you import them.
+If you have a georeferenced map and course file (IOF XML 3.0) then the controls will be automatically aligned when you import them.
 
 # Edit event
 Select the required event in the dropdown.
