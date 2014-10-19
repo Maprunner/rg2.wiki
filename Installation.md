@@ -7,7 +7,7 @@ To use Routegadget 2 you will require ftp access to your server. If this makes n
 
 3. If you have an existing Routegadget installation then go to step 4. If this is a new installation with no previous Routegadget installation then go to step 5.
 
-4. (Adding RG2 to an existing Routegadget installation). Use ftp to transfer the files to the server where you want to run Routegadget. Everything sits in or below a new directory called rg2 which is in the main Routegadget directory, at the same level as the kartat directory where the data files are stored. You should end up with a structure similar to:
+4. (Adding RG2 to an existing Routegadget installation). Use ftp to transfer the files to the server where you want to run Routegadget. Everything sits in or below a new directory called rg2 which is in the main Routegadget directory, at the same level as the kartat directory where the data files are stored. You should end up with a structure similar to that below. Now go to step 6.
 
          www.club.routegadget.co.uk
              /cgi-bin (old Routegadget files)
@@ -23,9 +23,7 @@ To use Routegadget 2 you will require ftp access to your server. If this makes n
                  /js
                  /lib
 
-Now go to step 6.
-
-5. (Creating a new Routegadget installation). Use ftp to transfer the files to the server where you want to run Routegadget. Everything sits in a new directory called rg2. The data files will be created in a directory called kartat. This will be created automatically when you first use RG2, based on the information you put in the configuration file. You should end up with a structure similar to:
+5. (Creating a new Routegadget installation). Use ftp to transfer the files to the server where you want to run Routegadget. Everything sits in a new directory called rg2. The data files will be created in a directory called kartat. This will be created automatically when you first use RG2. You should end up with a structure similar to:
 
          www.club.routegadget.co.uk
              /rg2
