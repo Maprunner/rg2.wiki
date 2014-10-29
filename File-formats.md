@@ -1,7 +1,7 @@
 ## General
 Data files are stored in the kartat directory. File names include _X to indicate association with a specific event ID.
 
-## hajontakanta_X.txt: 
+## hajontakanta_X.txt
 Sequence of controls for score events (and relays when treated as score events). May not always exist. Variant id is an index into ratapisteet_X.txt. For score events this is probably one per runner (although they could be combined). For relays this is one per gaffle.
 
 `variant id|name|control list`
@@ -9,7 +9,7 @@ Sequence of controls for score events (and relays when treated as score events).
 `45|Score Simon Errington|127_112_125_133_134_124_135_123_117_136_137_118_139_120`
 
 ## kartat.txt
-Map details. The map file is map id.jpg. The georef info is optional.
+Map details. The map file is map id.jpg. The georef info is optional. If present it allows creation of a worldfile to translate from GPS co-ordinates to map image pixels so that GPS routes can be aligned.
 
 `map id|name|georef info`
 
@@ -85,3 +85,6 @@ Controls on each course.  May not always exist.
 
 ## uspsw.txt
 Password for RG1 manager. Not used by RG2, which uses rg2userinfo.txt instead.
+
+## worldfile_X.txt
+Worldfile to convert georeferenced map to pixels. This is the original worldfile loaded when you add a map. Only exists if map is georeferenced.
