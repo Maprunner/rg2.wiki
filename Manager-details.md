@@ -23,7 +23,7 @@ Once you have logged in you will have access to three tabs:
 # Add event
 Supported formats:
 * Results file: Sportident CSV file, or any other CSV file that meets the [BOF results file requirements] (http://www.britishorienteering.org.uk/images/uploaded/downloads/events_results_submission_file_specification.pdf). RG2 will automatically detect if you are using commas or semicolons as the separator. If you are using [Autodownload] (http://www.sportident.co.uk/autodownload/) then you need to generate the file using the "Export OE splits" option.
-* Results file: IOF XML 2.0.3 and IOF XML 3.0. These may still not import corectly in all cases since there seems to be quite a lot of variation in how incomplete results are represented.
+* Results file: IOF XML 2.0.3 and IOF XML 3.0. Tested successfully with [Autodownload] (http://www.sportident.co.uk/autodownload/) and [SportSoftware] (http://www.sportsoftware.de/) files.
 * Course file: IOF XML 2.0.3 (tested from [OCAD] (https://www.ocad.com/en/), [Condes] (http://www.condes.net/) and [Purple Pen] (http://purplepen.golde.org/)) and IOF XML 3.0 (tested from OCAD).
 
 If you have a georeferenced map and course file (IOF XML 3.0) then the controls will be automatically aligned when you import them.
@@ -37,9 +37,9 @@ The available options are then:
 * Delete event.
 
 # Add map
-This currently supports JPG and GIF files. The original Routegadget converted all maps to JPG, so this has been retained in RG2. Therefore there is no real benefit in using GIFs.
+This currently supports JPG and GIF files. The original Routegadget converted all maps to JPG. RG2 now keeps a GIF file if that is what was initially uploaded, so this should allow smaller file sizes. It also creates a JPG file from the GIF file for compatibility with the original Routegadget.
 
-If the map is georeferenced then it is possible to read in the associated world file. This will allow alignment of courses and GPS files. The world file can be created as part of the OCAD export to JPG. A JGW file will be created in the same directory as the JPG file. Other methods are possible.
+If the map is georeferenced then it is possible to read in the associated world file. This will allow alignment of courses and GPS files. The world file can be created as part of the OCAD export to JPG or GIF. A JGW or GFW file will be created in the same directory as the JPG or GIF file. Other methods are possible.
 
 You need to specify the co-ordinate system used when producing the map. Two formats are built in by default:
 * GB National Grid (EPSG:27700)
