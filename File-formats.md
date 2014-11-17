@@ -42,7 +42,7 @@ Comments.
 ## merkinnat_X.txt
 Drawn routes
 
-`course id|result id|name|?|co-ordinate list`
+`course id|result id|name|variant id|co-ordinate list`
 
 `1|12|  Bennett Mike|null|N1313;-966N1328;-897N1180;-777N1065;-709`
 
@@ -65,6 +65,9 @@ Control locations for each course. For normal events there is one line per cours
 `variant id|co-ordinate list`
 
 `98|748;-1015N811;-692N481;-404N685;-311N809;-208N586;-852N423;-918N414;-1072N914;-1020N`
+
+## rg2userinfo.txt
+User name and hashed password for RG2 manager.
 
 ## sarjakanta_X.txt
 Temporary file that is deleted once event is set up correctly. Can be ignored.
