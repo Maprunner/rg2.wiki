@@ -47,20 +47,20 @@ Drawn routes
 `1|12|  Bennett Mike|null|N1313;-966N1328;-897N1180;-777N1065;-709`
 
 ## radat_X.txt
-Template for drawing courses
+Template for drawing courses. Not used by RG2, but created for compatibility with RG1.
 
 `variant id|?|name|drawing template`
 
 `1|1|Navy|2;567;-128;0;0N1;580;-333;0;0N4;576;-182;579;-314N1;496;-340;0;0N`
 
 ## rastikanta_X.txt
-Temporary file that is deleted once event is set up correctly. Can be ignored.
+Temporary file that is deleted once event is set up correctly. Not used or created by RG2. Can be ignored.
 
 ## ratakanta_X.txt
-Temporary file that is deleted once event is set up correctly. Can be ignored.
+Temporary file that is deleted once event is set up correctly. Not used or created by RG2. Can be ignored.
 
 ## ratapisteet_X.txt
-Control locations for each course. For normal events there is one line per course, indexed by course number. For score events and relays treated as score events there is one line per result, indexed by variant number.
+Control locations for each course. For normal events there is one line per course, indexed by course number. For score events and relays treated as score events there is one line per result, indexed by variant number. The list includes the start and finish locations.
 
 `variant id|co-ordinate list`
 
@@ -70,7 +70,7 @@ Control locations for each course. For normal events there is one line per cours
 User name and hashed password for RG2 manager.
 
 ## sarjakanta_X.txt
-Temporary file that is deleted once event is set up correctly. Can be ignored.
+Temporary file that is deleted once event is set up correctly. Not used or created by RG2. Can be ignored.
 
 ## sarjat_X.txt
 Course names.
