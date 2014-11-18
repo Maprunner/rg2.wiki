@@ -62,7 +62,7 @@ Temporary file that is deleted once event is set up correctly. Not used or creat
 ## ratapisteet_X.txt
 Control locations for each course. For normal events there is one line per course, indexed by course number. For score events and relays treated as score events there is one line per result, indexed by variant number. The list includes the start and finish locations.
 
-`variant id|co-ordinate list`
+`course/variant id|co-ordinate list`
 
 `98|748;-1015N811;-692N481;-404N685;-311N809;-208N586;-852N423;-918N414;-1072N914;-1020N`
 
