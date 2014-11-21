@@ -21,9 +21,13 @@ Cookies. Not used by RG2.
 ## kilpailijat_X.txt
 Results and splits.
 
-`result id|course id|name|start time|db id|variant id|time|splits`
+`result id|course id|name|start time|db id|variant id|time|splits|GPS co-ords`
 
 `12|3|Brown|Simon Errington|36363|182971__Simon Errington||44:45|118;170;219;387;499;`
+
+The splits field is only populated for results from the original results upload or where a result has been drawn and added to an event that started with no results.
+
+The GPS co-ords field is only populated if a GPS file has been uploaded.
 
 ## [kisat.txt](https://github.com/Maprunner/rg2/wiki/kisat.txt)
 Event details.
