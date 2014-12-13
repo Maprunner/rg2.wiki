@@ -22,7 +22,7 @@ Once you have logged in you will have access to three tabs:
 
 # Add event
 Supported formats:
-* Results file: Sportident CSV file, or any other CSV file that meets the [BOF results file requirements] (http://www.britishorienteering.org.uk/images/uploaded/downloads/events_results_submission_file_specification.pdf). RG2 will automatically detect if you are using commas or semicolons as the separator. If you are using [Autodownload] (http://www.sportident.co.uk/autodownload/) then you need to generate the file using the "Export OE splits" option.
+* Results file: Sportident CSV file, or any other CSV file that meets the [BOF results file requirements] (http://www.britishorienteering.org.uk/images/uploaded/downloads/events_results_submission_file_specification.pdf). RG2 will automatically detect if you are using commas or semicolons as the separator. If you are using [Autodownload] (http://www.sportident.co.uk/autodownload/) then you need to generate the file using the "Export OE splits" option. Emit Spklasse.csv files are also supported.
 * Results file: IOF XML 2.0.3 and IOF XML 3.0. Tested successfully with [Autodownload] (http://www.sportident.co.uk/autodownload/) and [SportSoftware] (http://www.sportsoftware.de/) files.
 * Course file: IOF XML 2.0.3 (tested from [OCAD] (https://www.ocad.com/en/), [Condes] (http://www.condes.net/) and [Purple Pen] (http://purplepen.golde.org/)) and IOF XML 3.0 (tested from OCAD).
 
@@ -39,14 +39,4 @@ The available options are then:
 # Add map
 This currently supports JPG and GIF files. The original Routegadget converted all maps to JPG. RG2 now keeps a GIF file if that is what was initially uploaded, so this should allow smaller file sizes. It also creates a JPG file from the GIF file for compatibility with the original Routegadget.
 
-If the map is georeferenced then it is possible to read in the associated world file. This will allow alignment of courses and GPS files. The world file can be created as part of the OCAD export to JPG or GIF. A JGW or GFW file will be created in the same directory as the JPG or GIF file. Other methods are possible.
-
-You need to specify the co-ordinate system used when producing the map. Two formats are built in by default:
-* GB National Grid (EPSG:27700)
-* Google (EPSG:900913).
-
-You can also define your own co-ordinate system in the configuration file. This is done by defining a [proj4 EPSG co-ordinate reference system] (http://spatialreference.org/ref/epsg/) and an associated parameter string. For example, for [EPSG:27700] (http://spatialreference.org/ref/epsg/27700/) the parameter string can be found by following the [proj4 link] (http://spatialreference.org/ref/epsg/27700/proj4/).
-
-For the GB National Grid you would need to add the following  definitions to rg2-config.php:
-* define('EPSG_CODE', "EPSG:27700");
-* define('EPSG_PARAMS', "+proj=tmerc +lat_0=49 +lon_0=-2 +k=0.9996012717 +x_0=400000 +y_0=-100000 +ellps=airy +datum=OSGB36 +units=m +no_defs ");
+If the map is georeferenced then it is possible to read in the associated world file. This will allow alignment of courses and GPS files. See the [[Georeferencing Maps|Georeferencing-maps]] page for further details of how to create georeferenced maps.
