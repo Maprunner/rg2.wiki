@@ -5,6 +5,7 @@ Welcome to the RG2 wiki.
     * [[Installation|Installation]]
     * [[Splitsbrowser integration|Splitsbrowser integration]]
     * [[Language configuration|Language configuration]]
+    * [[Georeferencing maps|Georeferencing-maps]]
 * [[Developer guide|Developer-information]]
     * [[File formats|File formats]]
 
