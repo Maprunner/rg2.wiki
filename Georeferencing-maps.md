@@ -1,4 +1,6 @@
-# Georeferencing your map
+# Video: [Georeferencing your map in RG2] (http://screencast-o-matic.com/u/VJsd/Georeferencing) 
+
+# Creating a georeferenced map
 
 Georeferencing involves defining a co-ordinate system for the map and then aligning it to the real world. You can do this when first starting to produce a map, or you can georeference an existing map. There are various resources available which provide more detailed information:
 
