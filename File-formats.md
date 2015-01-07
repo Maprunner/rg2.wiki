@@ -27,6 +27,8 @@ Results and splits.
 
 The splits field is only populated for results from the original results upload or where a result has been drawn and added to an event that started with no results.
 
+RG2 from bersion 0.9.8 abuses the db_id field to store position and status information. The field is formatted as dbid_#position#status.
+
 The GPS co-ords field is only populated if a GPS file has been uploaded.
 
 ## [kisat.txt](https://github.com/Maprunner/rg2/wiki/kisat.txt)
@@ -42,6 +44,8 @@ Comments.
 `course id|result id|runner name|?|comment`
 
 `5|115|Simon Errington||Comment text`
+
+There is one line for each route added, even if there are no comments. This means the file can be used to get a list of the most recenly added routes simply by reading through it backwards.
 
 ## merkinnat_X.txt
 Drawn routes
