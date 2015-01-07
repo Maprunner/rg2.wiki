@@ -27,7 +27,7 @@ Results and splits.
 
 The splits field is only populated for results from the original results upload or where a result has been drawn and added to an event that started with no results.
 
-RG2 from bersion 0.9.8 abuses the db_id field to store position and status information. The field is formatted as dbid_#position#status.
+RG2 from version 0.9.8 abuses the db_id field to store position and status information. The field is formatted as dbid_#position#status.
 
 The GPS co-ords field is only populated if a GPS file has been uploaded.
 
