@@ -34,9 +34,16 @@ The GPS co-ords field is only populated if a GPS file has been uploaded.
 ## [kisat.txt](https://github.com/Maprunner/rg2/wiki/kisat.txt)
 Event details.
 
-`event id|map id|type|name|date|club|level|comment`
+`event id|map id|format|name|date|club|level|comment`
 
 `122|119|1|St Albans City Race|2013-04-28|Happy Herts|R|Comments`
+
+Format values are from the original Routegadget file definitions:
+1: Normal event (courses plus results)
+2: Event with no results
+3: Score event
+
+This is a problem since it doesn't cope with score events with no results. This needs some further thought to solve, since it would be useful to support this format. But this needs not to break RG1 installations.
 
 ## kommentit_X.txt
 Comments.
