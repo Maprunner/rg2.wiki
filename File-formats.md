@@ -21,7 +21,7 @@ Cookies. Not used by RG2.
 ## kilpailijat_X.txt
 Results and splits.
 
-`result id|course id|name|start time|db id|variant id|time|splits|GPS co-ords`
+`result id|course id|course name|runner name|start time|db id|variant id|time|splits|GPS co-ords`
 
 `12|3|Brown|Simon Errington|36363|182971__Simon Errington||44:45|118;170;219;387;499;`
 
