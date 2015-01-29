@@ -40,3 +40,14 @@ To use Routegadget 2 you will require ftp access to your server. If this makes n
                  /js
 
 6. Your installation should now be available at e.g. http://www.yourdomain.com/routegadget/rg2
+
+#Possible problems
+If things don't work as expected:
+* check your rg2-config.php file
+* check that the kartat directory exists.
+
+If everything looks OK but you are still getting "SyntaxError: Unexpected token <" then you may have managed to insert hidden characters at the start of your rg2-config.php file. For a full discussion of this UTF8 BOM problem see  [this stackoverflow article.] (http://stackoverflow.com/questions/8028957/headers-already-sent-by-php)
+
+You can check if this is the problem if you upload the config file to [http://en.webhex.net/] (http://en.webhex.net/)
+
+The easiest solution is to recreate the config file starting from the github version and using a different text editor (something like notepad in Windows). 
