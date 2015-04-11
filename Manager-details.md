@@ -22,11 +22,13 @@ Once you have logged in you will have access to three tabs:
 
 # Add event
 Supported formats:
-* Results file: Sportident CSV file, or any other CSV file that meets the [BOF results file requirements] (http://www.britishorienteering.org.uk/images/uploaded/downloads/events_results_submission_file_specification.pdf). RG2 will automatically detect if you are using commas or semicolons as the separator. If you are using [Autodownload] (http://www.sportident.co.uk/autodownload/) then you need to generate the file using the "Export OE splits" option. Emit Spklasse.csv files are also supported.
+* Results file: RG2 reads the first line of a CSV file and tries to find all the necessary fields. Your CSV file must as a minimum have columns with the following names: 'Database Id', 'Surname', 'First name', 'Start', 'Time', 'Classifier', 'City' OR 'Club', 'Short', 'Course', 'Course controls', 'Place' OR 'Pl', 'Start punch', 'Control1', 'Punch1', 'Control2'. Sportident CSV files, or any other CSV file that meets the [BOF results file requirements] (http://www.britishorienteering.org.uk/images/uploaded/downloads/events_results_submission_file_specification.pdf) should work. RG2 will automatically detect if you are using commas or semicolons as the separator. If you are using [Autodownload] (http://www.sportident.co.uk/autodownload/) then you need to generate the file using the "Export OE splits" option. Emit Spklasse.csv files are also supported.
 * Results file: IOF XML 2.0.3 and IOF XML 3.0. Tested successfully with [Autodownload] (http://www.sportident.co.uk/autodownload/) and [SportSoftware] (http://www.sportsoftware.de/) files.
-* Course file: IOF XML 2.0.3 (tested from [OCAD] (https://www.ocad.com/en/), [Condes] (http://www.condes.net/) and [Purple Pen] (http://purplepen.golde.org/)) and IOF XML 3.0 (tested from OCAD).
+* Course file: IOF XML 2.0.3 (tested from [OCAD] (https://www.ocad.com/en/), [Condes] (http://www.condes.net/) and [Purple Pen] (http://purplepen.golde.org/)) and IOF XML 3.0 (tested from OCAD and Condes).
 
 If you have a georeferenced map and course file (IOF XML 3.0) then the controls will be automatically aligned when you import them.
+
+The Results file must be in UTF-8 format. If you see invalid characters in results then it probably means that your results file does not have this format. This can often be corrected by opening the original results file in Notepad (on Windows) and selecting "Save as..UTF-8". The results should then import correctly to RG2.
 
 # Edit event
 Select the required event in the dropdown.
