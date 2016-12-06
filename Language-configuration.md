@@ -6,4 +6,4 @@ There are three ways to change the RG2 language:
 
 2. Add the query string ?lang=fi to the web address. If the specified language exists then it will be loaded. If not then English will be used.
 
-3. The language can be changed from the Configuration options dialog, accessed via the cog icon. This automatically includes a list of all available language options, based on existence of the associated xx.txt file in the /lang directory.
+3. The language can be changed from the Configuration options dialog, accessed via the cog icon. This automatically includes a list of all available language options.
