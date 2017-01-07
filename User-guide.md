@@ -36,24 +36,29 @@ The results tab shows all results grouped by course. The checkbox next to a cour
 
 Click on a course name to expand it and see the results for that course.
 
-Runners who have drawn their route have a "Track" checkbox. Use this to show or hide the route. All GPS routes are listed separately at the bottom of the results list.
+Runners who have drawn their route have a checkbox under the "Pen" icon. Use this to show or hide the route. GPS routes are indicated with a "GPS" prefix and the name is in italics.
 
-Select runners for replay using the checkbox at the end of the row.
+Select runners for replay using the checkbox at the end of the row headed by the "Play" icon.
 
-Runners who entered a comment when they drew their route are shown underlined. You can read the comment by hovering your mouse over the runner name.
+Runners who entered a comment when they drew their route are shown underlined. You can read the comment by hovering your mouse over the runner name. You can read all comments for an event on the "Help" dialog accessed from the "Help" icon in the top right of the screen.
+
+If you have drawn your route for an event and you are viewing it on the same device that you drew it on then you should be able to delete the route by clicking on the Bin" icon next to the route.
 
 # <a name='draw-tab'>Draw tab</a>
 
-This tab allows you to draw your route or to upload a GPS file.
+This tab allows you to draw your route or to upload a GPS file. If this tab is not active then the event has been set up as read-only. There will also be a "Padlock" icon in the title bar.
 
 ## GPS file adjustment
-When you upload a file it is initially fitted to the course as closely as possible. Adjustment handles (small dots) are added at the start and end of the route. These are green when free to move and red when locked. Left click on a handle to toggle the lock. You can stretch and rotate around a single locked point, or between two locked points. In future the plan is to georeference maps and courses when they are added to RG2, and no adjustment will then be needed.
+When you upload a file it is initially fitted to the course as closely as possible. Adjustment handles (small dots) are added at the start and end of the route. These are green when free to move and red when locked. Left click on a handle to toggle the lock. You can stretch and rotate around a single locked point, or between two locked points.
+
+## GPS autofit
+There is an autofit function available which will attempt to fit your GPS route to your course. This usually works reasonably well, but it relies on all the controls being synchronised. It allows fro an offset of up to 20 seconds between the start of the GPS file and the actual start time. You can try manually adjusting this offset to find a better fit.
+
+If you do use autofit then you should always manually adjust the start and end of the route since these are often quite different to the positions defined in the course file.
 
 # <a name='replay-control-panel'>Replay control panel</a>
 
 The replay control panel is only displayed if one or more runners have been selected for replay on the Results tab. It is shown in the bottom right corner of the screen
-
-# <a name='display-options'>Display options</a>
 
 # <a name='useful-things'>Useful things to know</a>
 
@@ -64,3 +69,5 @@ The replay control panel is only displayed if one or more runners have been sele
 3. You can configure many of the display options by clicking the Configuration icon (a cog) in the top right corner of the screen.
 
 4. Links to RG2 can take you directly to a specific event by including #xx at the end of the link, where xx is the event number displayed when you hover over the event on the Events tab. If no event is specified then you will be taken to the Events tab and no map will be loaded initially.
+
+5. You can read all comments for an event on the "Help" dialog accessed from the "Help" icon in the top right of the screen.
