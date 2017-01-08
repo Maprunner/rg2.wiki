@@ -20,6 +20,9 @@ With a bit more effort it is possible to create your own results file and upload
 
 Your file should have a header row with field names as shown.It should then have a row per runner with the relevant details. The commas are important since they show blank fields.
 
+* [Example Excel file](http://www.routegadget.co.uk/assets/files/manual-results-file-example.xlsx)
+* [Example csv file exported from the Excel file](http://www.routegadget.co.uk/assets/files/manual-results-file-example.csv)
+
 >Database Id,Place,First name,Surname,Club,Start,Time,Classifier,Short,Course,Course controls,Start punch,Control1,Punch1,Control2,Punch2
 
 >1,1,Simon Errington,,HH,19.00,43.34,0,45 minute score,45 minute score,0,19.00,,,,
