@@ -1,7 +1,7 @@
 #Installation
 To use Routegadget 2 you will require ftp access to your server. If this makes no sense then the following information is not for you.
 
-1. Download the [files] (https://github.com/Maprunner/rg2/archive/master.zip) and extract them. Note that this will extract them to a directory called rg-master, which needs to be renamed to rg2.
+1. Download the [files](https://github.com/Maprunner/rg2/archive/master.zip) and extract them. Note that this will extract them to a directory called rg-master, which needs to be renamed to rg2.
 
 2. Rename the rg2-config.txt file to rg2-config.php in the /rg2 directory and enter the URL for your Routegadget installation. Change other configuration options as necessary.
 
@@ -46,8 +46,8 @@ If things don't work as expected:
 * check your rg2-config.php file
 * check that the kartat directory exists.
 
-If everything looks OK but you are still getting "SyntaxError: Unexpected token <" then you may have managed to insert hidden characters at the start of your rg2-config.php file. For a full discussion of this UTF8 BOM problem see  [this stackoverflow article.] (http://stackoverflow.com/questions/8028957/headers-already-sent-by-php)
+If everything looks OK but you are still getting "SyntaxError: Unexpected token <" then you may have managed to insert hidden characters at the start of your rg2-config.php file. For a full discussion of this UTF8 BOM problem see  [this stackoverflow article.](http://stackoverflow.com/questions/8028957/headers-already-sent-by-php)
 
-You can check if this is the problem if you upload the config file to [http://en.webhex.net/] (http://en.webhex.net/)
+You can check if this is the problem if you upload the config file to [http://en.webhex.net/](http://en.webhex.net/)
 
 The easiest solution is to recreate the config file starting from the github version and using a different text editor (something like notepad in Windows). 
