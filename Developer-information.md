@@ -2,7 +2,7 @@
 After testing a number of possible touch interface solutions it turned out that a simple home-grown solution worked best. Therefore the touch interface does not include any libraries. This might change when jquery-ui adds support for touch, which is meant to happen somewhen.
 
 #Grunt file
-[grunt.js] (http://gruntjs.com/) is used to build releases and to install rg2 on the routegadget.co.uk sites. It would make sense to install [node.js] (http://nodejs.org/) first so that you can install things via npm.
+[grunt.js](http://gruntjs.com/) is used to build releases and to install rg2 on the routegadget.co.uk sites. It would make sense to install [node.js](http://nodejs.org/) first so that you can install things via npm.
 
 ## grunt build (the default grunt task)
 Runs jshint followed by concat followed by uglify. The end result is rg2all.min.js which is the core script file loaded by index.php.
@@ -22,4 +22,4 @@ Adding a debug parameter to the call to rg2 will download the uncompressed .js f
 example: http://www.happyherts.routegadget.co.uk/rg2?debug
 
 #Testing
-I am currently investigating [karma] (http://karma-runner.github.io/0.10/index.html) and [jasmine] (http://pivotal.github.io/jasmine/). More information to follow.
+I am currently investigating [karma](http://karma-runner.github.io/0.10/index.html) and [jasmine](http://pivotal.github.io/jasmine/). More information to follow.
