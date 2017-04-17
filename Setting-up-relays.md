@@ -4,19 +4,19 @@ It is much more user-friendly to set things up by class. This requires some manu
 
 The main requirement is to define the classes that will be used to group results. Once you have done this you edit the course and results file to use these classes rather than courses.
 
-1) Open the course xml file in a text editor and delete all of the `<course>..</course>` information.
+1) Open the course xml file in a text editor and delete all of the `<Course>..</Course>` information.
 
 2) Add the following for each class. You need to replace "S" and "F" with whatever your start and finish control codes are. This assumes an IOF XML V3 format:
 
-    <Course>
-      <Name>A: Men's Premier</Name>
-      <CourseControl type="Start"
-        <Control>S</Control>
-      </CourseControl>
-      <CourseControl type="Finish">
-        <Control>F</Control>
-      </CourseControl>
-    </Course> 
+>     <Course>
+>        <Name>A: Men's Premier</Name>
+>        <CourseControl type="Start"
+>          <Control>S</Control>
+>        </CourseControl>
+>        <CourseControl type="Finish">
+>          <Control>F</Control>
+>        </CourseControl>
+>      </Course> 
 
 3) Edit the results file and change the "Course" information for each runner to use the relevant class name. Exactly how you do this depends on what your results format is.
 
