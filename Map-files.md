@@ -1,6 +1,6 @@
 RG2 accepts GIF and JPG formats. There is a balance between the size of the map file (bigger means that it will load slower) and the quality of the display.
 
-I generate most maps using OCAD. Recommended settings are to export as a GIF at 150 or 200 dpi. This is OK even for very detailed maps, and gives reasonable files sizes.
+I generate most maps using OCAD. Recommended settings are to export as a GIF at 150 or 200 dpi. This is OK even for very detailed maps, and gives reasonable file sizes. Nearly all events should be able to get to a file size of under 1Mb without compromising  the map quality. Try to avoid files over about 2Mb since these take a long time to load (especially on mobile devices) and offer little benefit.
 
 Other things to consider:
 * There is little point in going above 200 dpi. It just increases the file size and makes the course overprint very small, without any useful increase in image quality.
