@@ -1,4 +1,8 @@
-Version 0.7.9 and above include the ability to link directly from Routegadget 2 to the new javascript-based version of Splitsbrowser. The required steps for a standalone installation are:
+RG2 includes the ability to link directly to the javascript-based version of Splitsbrowser.
+
+For RG2 versions 1.4.0 and above you need to be running Splitsbrowser 3.4.1 as a minimum.
+
+The required steps for a standalone installation are:
 
 1. Obtain the [latest version of Splitsbrowser from Github](https://github.com/LukeWoodward/SplitsBrowser/archive/master.zip) and extract all the files to a suitable location. Typically this would be a directory called splitsbrowser at the same level as the rg2 and kartat directories.
 
