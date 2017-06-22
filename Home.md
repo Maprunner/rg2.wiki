@@ -2,13 +2,6 @@ Welcome to the RG2 wiki.
 
 * [[User Guide|User Guide]]
 * [[Manager Guide|Manager Guide]]
-    * [[Installation|Installation]]
-    * [[Splitsbrowser integration|Splitsbrowser integration]]
-    * [[Language configuration|Language configuration]]
-    * [[Map files|Map-files]]
-    * [[Georeferencing maps|Georeferencing-maps]]
-    * [[Setting up relays|Setting-up-relays]]
-    * [[Events with no results or split times|Events-with-no-results-or-split-times]]
 * [[Developer guide|Developer-information]]
     * [[File formats|File formats]]
 * [[Development Changelog|Development Changelog]]
