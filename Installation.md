@@ -1,4 +1,3 @@
-#Installation
 To use Routegadget 2 you will require ftp access to your server. If this makes no sense then the following information is not for you.
 
 1. Download the [files](https://github.com/Maprunner/rg2/archive/master.zip) and extract them. Note that this will extract them to a directory called rg-master, which needs to be renamed to rg2.
