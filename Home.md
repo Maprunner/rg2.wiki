@@ -2,8 +2,7 @@ Welcome to the RG2 wiki.
 
 * [[User Guide|User Guide]]
 * [[Manager Guide|Manager Guide]]
-* [[Developer guide|Developer-information]]
-    * [[File formats|File formats]]
+* [[Information for Developers|Information for Developers]]
 * [[Development Changelog|Development Changelog]]
 
 Some useful external links:
