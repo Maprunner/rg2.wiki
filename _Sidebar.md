@@ -1,4 +1,4 @@
-### User Guide
+### [[User Guide|User Guide]]
 1. [[RG2 page layout|User Guide#rg2-page-layout]]
 2. [[Events tab|User Guide#events-tab]]
 3. [[Courses tab|User Guide#courses-tab]]
@@ -8,7 +8,7 @@
 7. [[Display options|User Guide#display-options]]
 8. [[Useful things to know|User Guide#useful-things]]
 
-### Manager Guide
+### [[Manager Guide|Manager Guide]]
 1. [[Installing RG2|Installation]]
 2. [[Using the RG2 Manager|Using the RG2 Manager]]
 3. [[Map File Guidance|Map Files]]
