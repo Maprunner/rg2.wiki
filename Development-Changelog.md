@@ -15,7 +15,7 @@
 - Fixed drawing routes with missing controls
     - Routes can be saved even if you didn't visit every control on the course
     - GPS autofit now works properly with missing splits
-- **Manager** Allow mapping of classes to courses
+- **Manager** - Allow mapping of classes to courses
     - Results lists by class are now supported
 - Bug fixes
     - Fixed encoding of names in draw tab
@@ -23,7 +23,7 @@
 ### Version 1.4.1 - 21/05/2017
 - Minor changes
     - Upgraded to jQuery 3.2.1
-    - **Manager** Ignore blank rows in CSV results files
+    - **Manager** - Ignore blank rows in CSV results files
 - Bug fixes
     - Fixed back/forward functionality
     - Fixed route link so routes are now always static
