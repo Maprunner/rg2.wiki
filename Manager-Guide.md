@@ -1,8 +1,8 @@
 # Contents
 1. [[Installing RG2|Installation]]
-2. [[Using the RG2 Manager|Using the Manager]]
+2. [[Using the RG2 Manager|Using the RG2 Manager]]
 3. [[Map File Guidance|Map Files]]
-4. [[Adding Splitsbrowser Integration|SpiltsBrowser Integration]]
+4. [[Adding Splitsbrowser Integration|SplitsBrowser Integration]]
 5. [[Georeferencing Maps|Georeferencing Maps]]
 6. [[Setting up Relays|Setting up Relays]]
 7. [[Events with no Results or Split Times|Events with no Results or Split Times]]
