@@ -9,4 +9,5 @@
 8. [[Security and Caching|Security and Caching]]
 
 This guide provides information for those in charge of an RG2 installation on the recommended practices when using RG2.
+
 Please read through and familiarise yourself with all these pages before using the RG2 Manager.
