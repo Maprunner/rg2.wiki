@@ -39,3 +39,51 @@
 - Bug fixes
     - Fixed French translation encoding issues
     - **Manager** - Fixed tab change on event update issue
+
+### Version 1.3.4 - 18/02/2017
+- Added Russian translation
+
+### Version 1.3.3 - 02/02/2017
+- Minor changes
+    - Tidied up delete functionality
+    - Added enhanced favicon support
+    - Added support for SSL
+
+### Version 1.3.2 - 14/12/2016
+- Minor changes
+    - Redesigned information dialog
+    - Developer side cleanup
+
+### Version 1.3.1 - 26/11/2016
+- Added ability to delete drawn route
+    - Dustbin icon appears next to locally drawn routes in results list
+    - Last 10 routes can be deleted
+- Enhanced language support
+    - Includes Portuguese (Brazilian) translation
+- Bug fixes
+    - Fixed deleting event with no results
+    - Fixed incorrect results tab opening when accessed automatically
+
+### Version 1.3.0 - 19/09/2016
+- **Manager** - Added ability to make event read-only
+    - Lock icon appears in title bar
+    - Draw tab is disabled meaning no routes can be added
+- Minor changes
+    - Enhanced replay UI layout and added time multiplier
+    - Developer side cleanup
+- Bug fixes
+    - Fixed SplitsBrowser apostrophe bug
+
+### Version 1.2.9 - 04/09/2016
+- Minor changes
+    - Added POTOC
+    - Fixed display of bugged GPS files (lat 0, long 0)
+    - Developer side cleanup
+- Bug fixes
+    - Fixed bug with language not changing correctly
+
+### Version 1.2.8 - 09/07/2016
+- Added Italian and Japanese translations
+- Bug fixes
+    - Fixed 'rotate left' translation
+    - Fixed default comment handling
