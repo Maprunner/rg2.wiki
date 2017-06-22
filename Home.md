@@ -11,7 +11,7 @@ Welcome to the RG2 wiki.
     * [[Events with no results or split times|Events-with-no-results-or-split-times]]
 * [[Developer guide|Developer-information]]
     * [[File formats|File formats]]
-
+* [[Development Changelog|Development Changelog]]
 See the [[contents page|Home]] for a full list of what is available.
 
 Some useful external links:
