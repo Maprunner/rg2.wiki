@@ -38,7 +38,7 @@
     - API cleanup
 - Bug fixes
     - Fixed French translation encoding issues
-    - **Manager** - Fixed tab change on event update issue
+    - **Manager** - Fixed tab change on event update bug
 
 ### Version 1.3.4 - 18/02/2017
 - Added Russian translation
