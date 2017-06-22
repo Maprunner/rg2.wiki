@@ -1,8 +1,12 @@
 # Contents
 1. [[Installing RG2|Installation]]
 2. [[Using the RG2 Manager|Using the Manager]]
-3. [[Map file guidance|Map Files]]
+3. [[Map File Guidance|Map Files]]
 4. [[Adding Splitsbrowser Integration|SpiltsBrowser Integration]]
+5. [[Georeferencing Maps|Georeferencing Maps]]
+6. [[Setting up Relays|Setting up Relays]]
+7. [[Events with no Results or Split Times|Events with no Results or Split Times]]
+8. [[Security and Caching|Security and Caching]]
 
 # Security
 RG2 uses similar principles to RG1. It stores an encrypted password file (rg2userinfo.txt) in the kartat directory. User names and passwords must be at least five characters. If the file does not exist then it is created the first time that anyone tries to log in. The file can be deleted at any time if you have the necessary privileges. This would normally be via an FTP account. There is no ability to reset or retrieve passwords (other than by deleting the user file), and only one user can be created.
