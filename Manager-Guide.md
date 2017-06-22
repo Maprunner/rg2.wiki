@@ -5,8 +5,9 @@
 4. [[Adding Splitsbrowser Integration|SplitsBrowser Integration]]
 5. [[Georeferencing Maps|Georeferencing Maps]]
 6. [[Setting up Relays|Setting up Relays]]
-7. [[Events with no Results or Split Times|Events with no Results or Split Times]]
-8. [[Security and Caching|Security and Caching]]
+7. [[Language Confirguration|Language Confirguration]] 
+8. [[Events with no Results or Split Times|Events with no Results or Split Times]]
+9. [[Security and Caching|Security and Caching]]
 
 This guide provides information for those in charge of an RG2 installation on the recommended practices when using RG2.
 
