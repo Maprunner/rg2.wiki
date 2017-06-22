@@ -13,8 +13,6 @@ Welcome to the RG2 wiki.
     * [[File formats|File formats]]
 * [[Development Changelog|Development Changelog]]
 
-See the [[contents page|Home]] for a full list of what is available.
-
 Some useful external links:
 
 * [Routegadget UK](http://www.routegadget.co.uk)
