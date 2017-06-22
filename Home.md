@@ -1,6 +1,6 @@
 Welcome to the RG2 wiki. 
 
-* [[User guide|User-guide]]
+* [[User Guide|User Guide]]
 * [[Manager guide|Manager-details]]
     * [[Installation|Installation]]
     * [[Splitsbrowser integration|Splitsbrowser integration]]
