@@ -10,3 +10,12 @@
 - Bug fixes
     - Fixed course mapping for events with no results
     - Fixed encoding of title bar
+
+### Version 1.4.2 - 03/06/2017
+- Fixed drawing routes with missing controls
+    - Routes can be saved even if you didn't visit every control on the course
+    - GPS autofit now works properly with missing splits
+- **Manager** Allow mapping of classes to courses
+    - Results lists by class are now supported
+- Bug fixes
+    - Fixed encoding of names in draw tab
