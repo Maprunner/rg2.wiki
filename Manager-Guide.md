@@ -1,3 +1,7 @@
+#Contents
+1. [[Installing RG2|Manager Guide#installation]]
+
+
 # Accessing manager functionality
 The login page can be accessed by adding "?manage" to the normal web address (e.g. http://www.club.routegadget.co/uk/rg2?manage).
 
