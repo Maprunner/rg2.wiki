@@ -1,4 +1,4 @@
-### 21/06/207 - Version 1.4.3
+### Version 1.4.3 - 21/06/2017
 - Improved sharing functionality
     - Added share dialog box upon saving of route that highlights link to course and route
     - Added ability to share course and route to Twitter and Facebook
