@@ -5,7 +5,7 @@
 4. [[Adding Splitsbrowser Integration|SplitsBrowser Integration]]
 5. [[Georeferencing Maps|Georeferencing Maps]]
 6. [[Setting up Relays|Setting up Relays]]
-7. [[Language Confirguration|Language Confirguration]] 
+7. [[Language Configuration|Language Configuration]] 
 8. [[Events with no Results or Split Times|Events with no Results or Split Times]]
 9. [[Security and Caching|Security and Caching]]
 
