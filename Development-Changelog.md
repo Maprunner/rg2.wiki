@@ -5,8 +5,8 @@
     - Added share button in results list for routes drawn locally
     - Added links to Maprunner Twitter and Facebook
 - Runner distance displayed on replay
- - During replay animation, the current cumulative distance is displayed on the name label
- - Represented in pixels (px) for non-georeferenced events, metres (m) for those that are georeferenced
+    - During replay animation, the current cumulative distance is displayed on the name label
+    - Represented in pixels (px) for non-georeferenced events, metres (m) for those that are georeferenced
 - Bug fixes
- - Fixed course mapping for events with no results
- - Fixed encoding of title bar
+    - Fixed course mapping for events with no results
+    - Fixed encoding of title bar
