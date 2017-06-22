@@ -27,3 +27,15 @@
 - Bug fixes
     - Fixed back/forward functionality
     - Fixed route link so routes are now always static
+
+### Version 1.4.0 - 22/04/2017
+- Added ability to search for events and results
+- **Manager** - Added file size warning on oversized map upload
+    - [[See here|Map-files]] for information on uploading maps
+- Minor changes
+    - Added support for SplitsBrowser 3.4.1
+    - Title bar changed to event name
+    - API cleanup
+- Bug fixes
+    - Fixed French translation encoding issues
+    - **Manager** - Fixed tab change on event update issue
