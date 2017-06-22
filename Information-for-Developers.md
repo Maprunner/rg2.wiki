@@ -1,3 +1,8 @@
+# Contents
+1. [[Using Grunt|Using Grunt]]
+2. [[Debugging and Testing|Debugging and Testing]]
+3. [[File Formats|File Formats]]
+
 # Grunt
 [grunt.js](http://gruntjs.com/) is used to build releases and to install rg2 on the routegadget.co.uk sites. It would make sense to install [node.js](http://nodejs.org/) first so that you can install things via npm. Then install Grunt. 
 
