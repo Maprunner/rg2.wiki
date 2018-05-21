@@ -10,7 +10,7 @@ The main requirement is to define the classes that will be used to group results
 
 >     <Course>
 >        <Name>A: Men's Premier</Name>
->        <CourseControl type="Start"
+>        <CourseControl type="Start">
 >          <Control>S</Control>
 >        </CourseControl>
 >        <CourseControl type="Finish">
