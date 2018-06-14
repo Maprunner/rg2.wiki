@@ -30,3 +30,16 @@
 |   name   |   string   |          Course name         |
 |   xpos   |  number[]  | Array of control x positions |
 |   ypos   |  number[]  | Array of control y positions |
+## Result
+### Mandatory Response Body
+|     Key    | Value Type |   Value Description  |
+|:----------:|:----------:|:--------------------:|
+|  courseid  |   number   | Course id            |
+| coursename |   string   | Course name          |
+|    name    |   string   | Name of athlete      |
+|  position  |   string   | Position on course   |
+|  resultid  |   number   | Result id            |
+|   splits   |  number[]  | Time at each control |
+|  starttime |   number   | Time athlete started |
+|   status   |   string   | Status of result     |
+|    time    |   string   | Time for result      |
