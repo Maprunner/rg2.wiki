@@ -51,3 +51,10 @@
 |   scorex   |  number[]  |                   |
 |   scorey   |  number[]  |                   |
 |   variant  |   number   |                   |
+## Route
+### Mandatory Response Body
+| Key | Value Type | Value Description                            |
+|:---:|:----------:|----------------------------------------------|
+|  id |   number   | Route id                                     |
+|  x  |   string   | String of comma-separated x-values for Route |
+|  y  |   string   | String of comma-separated y-values for Route |
