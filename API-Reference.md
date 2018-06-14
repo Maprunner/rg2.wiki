@@ -1,19 +1,13 @@
 ## Events
-|   Key  | Optional? | Value Type | Value |
-|:------:|:---------:|:----------:|-------|
-|    A   |    Yes    |   number   |       |
-|    B   |    Yes    |   number   |       |
-|    C   |    Yes    |   number   |       |
-|    D   |    Yes    |   number   |       |
-|    E   |    Yes    |   number   |       |
-|    F   |    Yes    |   number   |       |
-|   id   |           |   number   |       |
-|  mapid |           |   number   |       |
-| suffix |    Yes    |   string   |       |
-| format |           |   number   |       |
-|  name  |           |   string   |       |
-|  date  |           |   string   |       |
-|  club  |           |   string   |       |
-|  type  |           |   string   |       |
-| locked |           |   boolean  |       |
-| comment|           |   string   |       |
+### Mandatory Response Body
+|   Key   | Value Type |                                        Value Description                                        |
+|:-------:|:----------:|:-----------------------------------------------------------------------------------------------:|
+|   club  |   string   |                                     Club that ran the Event                                     |
+| comment |   string   |                                          Event comment                                          |
+|   date  |   string   |                                   Date of event as YYYY-MM-DD                                   |
+|  format |   number   |              1 => 'Normal Event', 2 => 'Event with no Results', 3 => 'Score Event'              |
+|    id   |   number   |                                             Event id                                            |
+|  locked |   boolean  |                              true if Event is locked to new routes                              |
+|  mapid  |   string   |                                     id of map used for Event                                    |
+|   name  |   string   |                                            Event name                                           |
+|   type  |   string   | 'I' => 'International', 'N' => 'National', 'R' => 'Regional', 'L' => 'Local', 'T' => 'Training' |
