@@ -11,3 +11,13 @@
 |  mapid  |   string   |                                     id of map used for Event                                    |
 |   name  |   string   |                                            Event name                                           |
 |   type  |   string   | 'I' => 'International', 'N' => 'National', 'R' => 'Regional', 'L' => 'Local', 'T' => 'Training' |
+### Optional Response Body
+|   Key  | Value Type |       Value Description      |
+|:------:|:----------:|:----------------------------:|
+|    A   |   number   |                              |
+|    B   |   number   |                              |
+|    C   |   number   |                              |
+|    D   |   number   |                              |
+|    E   |   number   |                              |
+|    F   |   number   |                              |
+| suffix |   string   | '.gif' if map file is a .gif |
