@@ -21,3 +21,12 @@
 |    E   |   number   |                              |
 |    F   |   number   |                              |
 | suffix |   string   | '.gif' if map file is a .gif |
+## Course
+### Mandatory Response Body
+|    Key   | Value Type |       Value Description      |
+|:--------:|:----------:|:----------------------------:|
+|   codes  |  string[]  |    Array of control codes    |
+| courseid |   number   |           Course id          |
+|   name   |   string   |          Course name         |
+|   xpos   |  number[]  | Array of control x positions |
+|   ypos   |  number[]  | Array of control y positions |
