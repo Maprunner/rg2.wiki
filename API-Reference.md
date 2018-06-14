@@ -1,7 +1,7 @@
 ## Events
 ### Mandatory Response Body
 |   Key   | Value Type |                                        Value Description                                        |
-|:-------:|:----------:|:-----------------------------------------------------------------------------------------------:|
+|:-------:|:----------:|:------------------------------------------------------------------------------------------------|
 |   club  |   string   |                                     Club that ran the Event                                     |
 | comment |   string   |                                          Event comment                                          |
 |   date  |   string   |                                   Date of event as YYYY-MM-DD                                   |
@@ -13,7 +13,7 @@
 |   type  |   string   | 'I' => 'International', 'N' => 'National', 'R' => 'Regional', 'L' => 'Local', 'T' => 'Training' |
 ### Optional Response Body
 |   Key  | Value Type |       Value Description      |
-|:------:|:----------:|:----------------------------:|
+|:------:|:----------:|:-----------------------------|
 |    A   |   number   |                              |
 |    B   |   number   |                              |
 |    C   |   number   |                              |
@@ -24,7 +24,7 @@
 ## Course
 ### Mandatory Response Body
 |    Key   | Value Type |       Value Description      |
-|:--------:|:----------:|:----------------------------:|
+|:--------:|:----------:|:-----------------------------|
 |   codes  |  string[]  |    Array of control codes    |
 | courseid |   number   |           Course id          |
 |   name   |   string   |          Course name         |
@@ -33,7 +33,7 @@
 ## Result
 ### Mandatory Response Body
 |     Key    | Value Type |   Value Description  |
-|:----------:|:----------:|:--------------------:|
+|:----------:|:----------:|:---------------------|
 |  courseid  |   number   | Course id            |
 | coursename |   string   | Course name          |
 |    name    |   string   | Name of athlete      |
