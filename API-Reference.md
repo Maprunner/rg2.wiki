@@ -43,3 +43,11 @@
 |  starttime |   number   | Time athlete started |
 |   status   |   string   | Status of result     |
 |    time    |   string   | Time for result      |
+### Optional Response Body
+|     Key    | Value Type | Value Description |
+|:----------:|:----------:|-------------------|
+|  comments  |   string   |                   |
+| scorecodes |  number[]  |                   |
+|   scorex   |  number[]  |                   |
+|   scorey   |  number[]  |                   |
+|   variant  |   number   |                   |
