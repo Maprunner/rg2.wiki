@@ -27,7 +27,7 @@ If you don't have a GPS trace of your run you can draw it in manually by clickin
 The courses tab shows a list of all the courses at an event, with information on how many runners each course had, and how many routes have been uploaded. Checking the left-hand box will display the course on the map, and checking the right hand box will display all routes for that course.
 
 # The Results Tab
-## Basics
 The results tab holds the full breakdown of results for each of the courses. Checking the box in the course header will display the course on the map, whilst clicking the header will open up the results dropdown. If a runner has uploaded a route, a route checkbox will be present next to their name which can be used to display the track on the map. If the event used personal courses (score events, gaffles, butterflies etc.) an additional checkbox will be present to the left of the runner's name that is used to display their personal course.
-## Route Animation
+
+# Route Animation
 To add runners to the playback animation, check the right-hand box in the results pane. This will open the animation controls in the bottom right of the screen. If a runner has not uploaded a route, the animation show them following the straight-line between controls.
