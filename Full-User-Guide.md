@@ -22,3 +22,12 @@ If the map is not geo-referenced you will have to manually adjust the trace to f
 When uploading a GPS trace, the 'Autofit' button can be used to adjust your trace automatically. As mentioned above, this should be avoided on geo-referenced events as it is likely to result in a worse fit. On non-georeferenced maps, 'Autofit' normally does a good job of adjusting your trace to fit the course, but remember that the trace can also be manually adjusted after autofitting - for example, to correct a trace that starts before the start kite.
 ## Adding a manual route
 If you don't have a GPS trace of your run you can draw it in manually by clicking on the map to link up the controls. While drawing, the map can be adjusted by dragging, and zoomed in and out by scrolling. You can also rotate the map by using the buttons in the top right-hand corner. When the 'Align map to next control' box is selected, the map will automatically rotate to have the current leg facing straight up.
+
+# The Courses Tab
+The courses tab shows a list of all the courses at an event, with information on how many runners each course had, and how many routes have been uploaded. Checking the left-hand box will display the course on the map, and checking the right hand box will display all routes for that course.
+
+# The Results Tab
+## Basics
+The results tab holds the full breakdown of results for each of the courses. Checking the box in the course header will display the course on the map, whilst clicking the header will open up the results dropdown. If a runner has uploaded a route, a route checkbox will be present next to their name which can be used to display the track on the map. If the event used personal courses (score events, gaffles, butterflies etc.) an additional checkbox will be present to the left of the runner's name that is used to display their personal course.
+## Route Animation
+To add runners to the playback animation, check the right-hand box in the results pane. This will open the animation controls in the bottom right of the screen. If a runner has not uploaded a route, the animation show them following the straight-line between controls.
