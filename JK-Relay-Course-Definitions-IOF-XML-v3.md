@@ -1,0 +1,155 @@
+````
+<Course>
+  <Name>A: JK Trophy</Name>
+  <CourseControl
+      type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>B: Women's Trophy</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>C: Men's Short</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>D: Women's Short</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>E: Senior Men (M120+)</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>F: Senior Women (W120+)</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>G: Veteran Men (M165+)</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>H: Veteran Women (W165+)</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>J: Ultra-Veterans (M/W 210+)</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>K: Intermediate Men (M48-)</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>L: Intermediate Women (W48-)</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>M: Junior Relay (M/W 40-)</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>N: Mini Relay</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>P: Mixed Ad Hoc</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
