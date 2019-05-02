@@ -21,3 +21,5 @@ The main requirement is to define the classes that will be used to group results
 3) Edit the results file and change the "Course" information for each runner to use the relevant class name. Exactly how you do this depends on what your results format is.
 
 4) You can now create the event using the two edited files. Make sure you check the "Individual courses (butterfly/score/relay)" checkbox when creating the event.
+
+[Full JK Relay XML definition](https://github.com/Maprunner/rg2/wiki/JK-Relay-Course-Definitions-IOF-XML-v3)
