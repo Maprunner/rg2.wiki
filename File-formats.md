@@ -25,7 +25,7 @@ Results and splits.
 
 `12|3|Brown|Simon Errington|36363|182971__Simon Errington||44:45|118;170;219;387;499;`
 
-The splits field is only populated for results from the original results upload or where a result has been drawn and added to an event that started with no results.
+The splits field is only populated for results from the original results upload or where a result has been drawn and added to an event that started with no results. Its consists of comma-separated cumulative seconds at each control plus the finish.
 
 RG2 from version 0.9.8 abuses the db_id field to store position and status information. The field is formatted as dbid_#position#status.
 
@@ -94,7 +94,7 @@ Course names.
 
 `1|Brown`
 
-##sarjojenkoodit_X.txt
+## sarjojenkoodit_X.txt
 Controls on each course.  May not always exist.
 
 `variant id|start code|(code|)finish code`
