@@ -25,7 +25,15 @@ Supported file formats:
 
 If you have a georeferenced map and course file (IOF XML 3.0) then the controls will be automatically aligned when you import them.
 
-There is a checkbox option to sort the results file. This should not normnally be needed, and it is better to make sure that the results file itself is sorted as you want it. If you do use the checkbox then it will sort by course, then position, then time and then name. If your results file is by class and several classes run one course then sorting within RG2 is not a good idea, since all the position 1s will come first, followed by all the position 2s and so on.
+If the map is not georeferenced then the controls and map will likely need to be manually aligned: 
+1. Select two controls to reposition to align all controls. (For example bottom-left and top-right controls on map).
+2. **Click-and-drag** a control to its correct location on the map and release the click.
+3. **Click-to-lock** - Lock that control in its position by single-clicking the control. The control will display a red-dot indicator to show it is locked.
+4. **Click-and-drag** another control to its correct location on the map and release the click. All controls will scale to fit.
+5. Single-click the red-dot locked indicator to unlock it.
+6. Check the other control positions and if needed use the click-and-drag or lock-and-resize to get all controls placed correctly.   
+
+There is a checkbox option to sort the results file. This should not normally be needed, and it is better to make sure that the results file itself is sorted as you want it. If you do use the checkbox then it will sort by course, then position, then time and then name. If your results file is by class and several classes run one course then sorting within RG2 is not a good idea, since all the position 1s will come first, followed by all the position 2s and so on.
 # Edit event
 Select the required event in the dropdown.
 
