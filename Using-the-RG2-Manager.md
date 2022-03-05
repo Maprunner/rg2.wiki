@@ -43,5 +43,8 @@ The available options are then:
 * Delete route
 * Delete event.
 
+# Delete maps
+This tab shows a list of maps which have been added but are not yet used by an event. You can delete selected maps if wanted.
+
 # Locking an Event
 When you create an event, or at any time afterwards, it is possible to lock it by selecting the checkbox. This will make the event read-only. It shows up as a lock icon in the title bar, and the Draw tab is greyed out. People will be able to see the map, courses and results but they will not be able to draw routes. This will allow you to check that everything has been set up correctly. The event can be unlocked on the "Edit event" tab.
