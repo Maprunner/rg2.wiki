@@ -1,0 +1,199 @@
+````
+<Course>
+  <Name>A - Men's Premier</Name>
+  <CourseControl
+      type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>B - Women's Premier</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>C: Men's Short</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>D: Women's Short</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>E - M40</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>F - W40</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>G - M50</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>H - W50</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>J - M60</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>K - W60</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>L - M/W70</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>M - M18</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>N - W18</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>P - M14</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>Q - W14</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>R - Mini Relay</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>S - Mixed Ad Hoc</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
+<Course>
+  <Name>T - Junior Ad Hoc (M/W18-)</Name>
+  <CourseControl
+        type="Start">
+    <Control>S</Control>
+  </CourseControl>
+  <CourseControl
+        type="Finish">
+    <Control>F</Control>
+  </CourseControl>
+</Course>
