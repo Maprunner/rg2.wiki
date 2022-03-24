@@ -23,3 +23,4 @@ The main requirement is to define the classes that will be used to group results
 4) You can now create the event using the two edited files. Make sure you check the "Individual courses (butterfly/score/relay)" checkbox when creating the event.
 
 [Full JK Relay XML definition](https://github.com/Maprunner/rg2/wiki/JK-Relay-Course-Definitions-IOF-XML-v3)
+[Full British Relays XML definition](https://github.com/Maprunner/rg2/wiki/British-Relays-Course-Definitions-IOF-XML-v3)
