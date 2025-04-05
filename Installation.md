@@ -1,49 +1,39 @@
 To use Routegadget 2 you will require ftp access to your server. If this makes no sense then the following information is not for you.
 
-1. Download the [files](https://github.com/Maprunner/rg2/archive/master.zip) and extract them. Note that this will extract them to a directory called rg-master, which needs to be renamed to rg2.
+The necessary [files](https://github.com/Maprunner/rg2/archive/master.zip) can be downloaded from Github. This zip file includes everything you need to set up a development environment as well as to create a specific installation of Routegadget 2. To set up a site:
 
-2. Rename the rg2-config.txt file to rg2-config.php in the /rg2 directory and enter the URL for your Routegadget installation. Change other configuration options as necessary.
+1. Use ftp to syncronise the files from the /dist directory from the zip file with a /rg2 directory on the server where you want to run Routegadget. Everything sits in a directory called rg2. Data files are held in a separate /kartat directory. This will be created automatically when you first use RG2 if you have not already created it. 
 
-3. If you have an existing Routegadget installation then go to step 4. If this is a new installation with no previous Routegadget installation then go to step 6.
+2. You need to add a configuration file for your specific implementation. Rename the rg2-config.txt in the zip file to rg2-config.php. Enter the URL for your Routegadget installation. Change other configuration options as necessary. Copy this configuration file to the /rg2 directory on the server.
 
-4. (Adding RG2 to an existing Routegadget installation). Use ftp to transfer the files to the server where you want to run Routegadget. Everything sits in or below a new directory called rg2 which is in the main Routegadget directory, at the same level as the kartat directory where the data files are stored. You should end up with a structure similar to that below. The rg2-config.php should have the following line:
-
-         www.yourdomain.com
-             /cgi-bin (old Routegadget files)
-             /html (old Routegadget files)
-             /img (old Routegadget files)
-             /kartat (old Routegadget data)
-             /rg2
-                 /css
-                 /img
-                 /lang
-                 /lock
-                 /log
-                 /js
-                 /lib
-
-5. Your installation should now be available at e.g. http://www.yourdomain.com/rg2
-
-6. (Creating a new Routegadget installation). Use ftp to transfer the files to the server where you want to run Routegadget. Everything sits in a new directory called rg2. The data files will be created in a sub-directory called kartat. This will be created automatically when you first use RG2 if you have not already created it. You should end up with a structure similar to:
+3. You should end up with a structure similar to:
 
          www.yourdomain.com
-           /routegadget
-             /kartat (created automatically if not already created)
-             /rg2
-                 /css
-                 /img
-                 /lang
-                 /lib
-                 /lock
-                 /log
-                 /js
+           /kartat (created automatically if not already created)
+           /rg2
+             /.vite
+             /app
+             /assets
+             /img
+             /lang
+             /lock
+             /log
 
-6. Your installation should now be available at e.g. http://www.yourdomain.com/routegadget/rg2
+2. The /rg2 directory should contain:
 
-#Possible problems
+        index.php
+        manifest.json
+        rg2-config.php
+        rg2api.php
+  
+
+Your installation should now be available at e.g. https://www.yourdomain.com/rg2
+
+# Possible problems
 If things don't work as expected:
 * check your rg2-config.php file
-* check that the kartat directory exists.
+* check that the kartat directory exists
+* use the developer tools in your browser (F12 or equivalent) to check for console messages.
 
 If everything looks OK but you are still getting "SyntaxError: Unexpected token <" then you may have managed to insert hidden characters at the start of your rg2-config.php file. For a full discussion of this UTF8 BOM problem see  [this stackoverflow article.](http://stackoverflow.com/questions/8028957/headers-already-sent-by-php)
 
