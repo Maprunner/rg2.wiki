@@ -1,8 +1,10 @@
 To use Routegadget 2 you will require ftp access to your server. If this makes no sense then the following information is not for you.
 
-The necessary [files](https://github.com/Maprunner/rg2/archive/master.zip) can be downloaded from Github. This zip file includes everything you need to set up a development environment as well as to create a specific installation of Routegadget 2. To set up a site:
+The necessary [files](https://github.com/Maprunner/rg2/archive/master.zip) can be downloaded from Github. This zip file includes everything you need to set up a development environment as well as to create a specific installation of Routegadget 2.
 
-1. Use ftp to syncronise the files from the /dist directory from the zip file with a /rg2 directory on the server where you want to run Routegadget. Everything sits in a directory called rg2. Data files are held in a separate /kartat directory. This will be created automatically when you first use RG2 if you have not already created it. 
+****The production version is held in the /dist directory.**** To set up a site:
+
+1. Use ftp to **synchronise the files from the /dist directory from the zip file with a /rg2 directory on the server** where you want to run Routegadget. Everything sits in a directory called rg2. Data files are held in a separate /kartat directory. This will be created automatically when you first use RG2 if you have not already created it. 
 
 2. You need to add a configuration file for your specific implementation. Rename the rg2-config.txt in the zip file to rg2-config.php. Enter the URL for your Routegadget installation. Change other configuration options as necessary. Copy this configuration file to the /rg2 directory on the server.
 
@@ -31,6 +33,7 @@ Your installation should now be available at e.g. https://www.yourdomain.com/rg2
 
 # Possible problems
 If things don't work as expected:
+* make sure that you have installed the files from the /dist directory
 * check your rg2-config.php file
 * check that the kartat directory exists
 * use the developer tools in your browser (F12 or equivalent) to check for console messages.
